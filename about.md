@@ -41,10 +41,10 @@ BAM’s board of directors includes:
 
 - Ben Schwartz
 - Chris Callahan
-- David Lindenberg
+- David Lindenberg, Treasurer-elect
 - Fanglai Wang
 - Patty Rutins
-- Peter Radocchia
+- Peter Radocchia, President-elect
 
 ## Founding Organizing Committee
 
