@@ -1,5 +1,5 @@
 ---
-last_modified_at: 2026-09-27T20:11:44-04:00
+last_modified_at: 2026-12-13T20:06:08-05:00
 description: "Learn about BAM’s mission, makerspace beginnings, community partnerships, board of directors, and founding organizers in Bennington, Vermont."
 layout: "default"
 title: "About"
@@ -41,10 +41,10 @@ BAM’s board of directors includes:
 
 - Ben Schwartz
 - Chris Callahan
-- David Lindenberg
+- David Lindenberg, Treasurer-elect
 - Fanglai Wang
 - Patty Rutins
-- Peter Radocchia
+- Peter Radocchia, President-elect
 
 ## Founding Organizing Committee
 
