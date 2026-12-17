@@ -39,12 +39,12 @@ BAM coordinates and collaborates with several other local organizations includin
 
 BAM’s board of directors includes:
 
-- Ben Schwartz
+- Peter Radocchia, President
+- Ben Schwartz, Vice President
+- Patty Rutins, Secretary
+- David Lindenberg, Treasurer
 - Chris Callahan
-- David Lindenberg, Treasurer-elect
 - Fanglai Wang
-- Patty Rutins
-- Peter Radocchia, President-elect
 
 ## Founding Organizing Committee
 
