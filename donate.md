@@ -1,5 +1,5 @@
 ---
-last_modified_at: 2026-09-27T14:26:10-04:00
+last_modified_at: 2026-12-22T20:00:02Z
 description: "Support BAM’s volunteer-run youth robotics programs. Donate through PayPal or by check, or learn how to volunteer."
 layout: "default"
 title: "Donate"
@@ -22,4 +22,4 @@ If you'd like to make a financial donation you can do so online using [PayPal](h
 
 [Donate via PayPal](https://www.paypal.com/donate/?hosted_button_id=HPQY5NA3Z59C2){: .btn-gold}
 
-The Bennington Area Makers, Inc. is a 501(c)(3) nonprofit organization (EIN 84-5124653). Donations are tax-deductible to the extent permitted by law.
+Bennington Area Makers, Inc. is a 501(c)(3) nonprofit organization (EIN 84-5124653). Donations are tax-deductible to the extent permitted by law.
